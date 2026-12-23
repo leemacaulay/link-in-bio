@@ -5,13 +5,13 @@ title = 'Lee Macaulay'
 [params]
 avatar = "/img/avatar.webp"
 username = "Lee Macaulay"
-description = "Journalist and audio editorial manager"
+description = "Product-minded audio editorial manager"
 networks = ["twitter", "instagram" ,"github", "mastodon"]
 
 [params.social]
 twitter = "lmcly"
 github = "leemacaulay"
-instagram = "ljmcly"
+instagram = "lmclyfyi"
 mastodon = "@lmcly"
 
 [params.social.base]
